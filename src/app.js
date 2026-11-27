@@ -1,5 +1,6 @@
 //Estoy comprobando haciendo un pequeño cambio
 const express = require("express");
+variableNoDeclarada = 123;
 const { createService } = require("./taskService");
 function createApp(repository) {
   const app = express();
