@@ -1,5 +1,4 @@
 const express = require("express");
- variableSinUsar = 123;
 const { createService } = require("./taskService");
 function createApp(repository) {
   const app = express();
