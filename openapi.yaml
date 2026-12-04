@@ -43,7 +43,7 @@ paths:
               type: object
               required: [title]
               properties:
-                title: { type: string }
+                title: { type: entero_roto }
       responses:
         "201": { description: Tarea creada }
         "400": { description: Título no válido }
