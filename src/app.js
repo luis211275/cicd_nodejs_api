@@ -1,3 +1,5 @@
+const variableSinUsar = 123;
+
 //Estoy comprobando haciendo un pequeño cambio
 const express = require("express");
 const { createService } = require("./taskService");
